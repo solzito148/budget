@@ -67,7 +67,7 @@
     "files": {
       "CIUDAD": {
         "local": "CIUDAD/Gastos_CIUDAD_1132_2026.xlsx",
-        "drive_id": "1Kli3puJBoJuyJp8dNiMpUv1fA2UoVWDA"
+        "drive_id": "1B2qLXCq81a41c_S-xzGxpB-7AMNFgZr4"
       },
       "OHIGGINS": {
         "local": "OHIGGINS/Gastos_OHIGGINS_2026.xlsx",
@@ -83,7 +83,7 @@
       },
       "SOL": {
         "local": "SOL/Gastos_SOL_2026.xlsx",
-        "drive_id": "1dnZsKqGgk0XIy_v7E7uwGZp3G4yVUA2T",
+        "drive_id": "1dhOaXdYJLkQGODmfdfMBqEKLgiqkGU_h",
         "drive_name": "Gastos_Personales_SOL_2026.xlsx"
       },
       "RENDICIONES": {
@@ -92,7 +92,7 @@
       },
       "CONSOLIDADO": {
         "local": "CONSOLIDADO/Consolidado_2026.xlsx",
-        "drive_id": "1H2epUh9c_HaFvDAtxpW-TY0wfGF-YzJL",
+        "drive_id": "1TrnDuDDH9TgLOrxem1VO0qR-Aecyur4A",
         "build": "python3 tools/consolidar_2026.py"
       },
       "REGISTRO_GMAIL": {
