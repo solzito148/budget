@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-23",
+  "updated": "2026-12-18",
   "policy": "OBLIGATORIO desde 2026-10-23: toda alta/edición de planillas de gastos debe overwrite en esta carpeta Drive antes de cerrar la tarea. Git/local solo no alcanza.",
   "root_folder": {
     "name": "03_Finanzas_y_Gastos",
@@ -10,8 +10,10 @@
   "files": {
     "CIUDAD": {
       "local": "CIUDAD/Gastos_CIUDAD_1132_2026.xlsx",
-      "drive_id": "1xnT1W5oObGF8VLho511-P_KxIBev70c7",
-      "drive_name": "Gastos_CIUDAD_1132_2026.xlsx"
+      "drive_id": "1B2qLXCq81a41c_S-xzGxpB-7AMNFgZr4",
+      "drive_name": "Gastos_CIUDAD_1132_2026.xlsx",
+      "replaced_drive_id": "1xnT1W5oObGF8VLho511-P_KxIBev70c7",
+      "note": "Copia creada 2026-12-05 por el conector de Drive: es la que el conector puede sobrescribir. La anterior (replaced_drive_id) es de solo lectura para el conector; sus datos únicos (ABL ago–nov, Spotify nov, meses BONORINO por período) se fusionaron el 2026-12-18."
     },
     "SOL": {
       "local": "SOL/Gastos_SOL_2026.xlsx",
@@ -27,8 +29,10 @@
     },
     "AVA": {
       "local": "AVA/Gastos_AVA_2026.xlsx",
-      "drive_id": "1ArzZnX0C7w1Ff5F5OXhLfhd-XcSCE844",
-      "drive_name": "Gastos_AVA_2026.xlsx"
+      "drive_id": "1a-WjTXQBMCe9lD-_PeAZdh1XTsOz1ftd",
+      "drive_name": "Gastos_AVA_2026.xlsx",
+      "replaced_drive_id": "1ArzZnX0C7w1Ff5F5OXhLfhd-XcSCE844",
+      "note": "Copia creada 2026-12-04 por el conector (cuotas 10–14). La anterior quedó igual a master y desactualizada."
     },
     "OHIGGINS": {
       "local": "OHIGGINS/Gastos_OHIGGINS_2026.xlsx",

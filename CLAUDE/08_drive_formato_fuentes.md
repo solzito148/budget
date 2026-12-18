@@ -39,6 +39,11 @@ Extracto oficial
   → recién ahí dar por cerrado
 ```
 
+### No crear copias duplicadas en Drive
+
+- Usar siempre los `drive_id` de `CIUDAD/_inbox/drive_excel_canonico.json`.
+- El conector de Google Drive de Claude solo puede sobrescribir archivos que él mismo creó. Si el archivo canónico figura como no editable, **no subir un archivo nuevo con el mismo nombre**: avisar a Sol y frenar. Así se generaron en dic-2026 las copias dobles de CIUDAD y AVA.
+
 ## Drive
 
 - Excels: https://drive.google.com/drive/folders/1fc6P038_VTOXtH_GzZRti1rv_UD14w29  
