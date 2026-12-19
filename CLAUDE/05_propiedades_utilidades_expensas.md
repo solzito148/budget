@@ -46,7 +46,7 @@ El settlement MP no trae partida → verla en el Histórico de AGIP en la app de
 |-----------|---------|---------|
 | OHIGGINS | `3016365` | OHIGGINS |
 | BONORINO | `1084069` | BONORINO |
-| CIUDAD | pendiente confirmar (BBVA `0070039773890`; antes `397789`) | CIUDAD |
+| CIUDAD | `3977389` (BBVA `0070039773890`) | CIUDAD |
 | AVA | pendiente | — |
 
 ## Limpieza CIUDAD

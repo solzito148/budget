@@ -5,6 +5,6 @@ Edenor,OHIGGINS,Marta Chagas (Sanes M.i.chagas),9267222037,,,SI,BBVA Visa Signat
 Metrogas,CIUDAD,Maria Soledad Sanes,30010996459,40049923,2679880112,SI,BBVA Visa Signature (METROGAS SA DEB),GAS CIUDAD · mes = fecha cobro BBVA DEB (no período consumo) · Ene–Jun 2026 alineado a resúmenes Visa
 Metrogas,OHIGGINS,INVALMAR SRL (Ivilmar),10139236800,8683287,2685438703,NO,Mercado Pago,GAS OHIGGINS O'Higgins 2225 8 · no en TC BBVA · mes = período de la boleta (pago MP suele ser mes siguiente; ej. pago 14-jul = junio; factura julio vence 14-ago)
 Edesur,BONORINO,,3932799,,,NO,Mercado Pago,LUZ BONORINO · no en TC BBVA
-ABL,CIUDAD,,,pendiente,,NO,Mercado Pago,partida AGIP sin confirmar (BBVA 0070039773890; antes 397789) · se decide solo por partida nunca por monto
+ABL,CIUDAD,,,3977389,,NO,Mercado Pago,partida AGIP 3977389 (BBVA CIUDADABL 0070039773890) · solo por partida
 ABL,OHIGGINS,,,3016365,,NO,Mercado Pago,partida AGIP 3016365 · solo por partida
 ABL,BONORINO,,,1084069,,NO,Mercado Pago,partida AGIP 1084069 · solo por partida

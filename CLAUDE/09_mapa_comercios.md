@@ -60,7 +60,7 @@
 | Metrogas 10139236800 | OHIGGINS | GAS |
 | ABL partida 3016365 | OHIGGINS | ABL |
 | ABL partida 1084069 | BONORINO | ABL |
-| ABL partida CIUDAD (pendiente confirmar; BBVA `0070039773890`) | CIUDAD | ABL |
+| ABL partida `3977389` (BBVA `0070039773890`) | CIUDAD | ABL |
 | Consorcio Propiet / Patagonia CBU… | CIUDAD | Expensas |
 | Cons Bonorino 82 | BONORINO | Expensas |
 | Consorcio Copropi 30-58711816-5 | OHIGGINS | Expensas |
