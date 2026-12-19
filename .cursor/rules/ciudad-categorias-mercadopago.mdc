@@ -71,10 +71,12 @@ Otras exclusiones:
 - **Personal / Personal Pago directo** → **OHIGGINS** · `TV CABLE-INTERNET` / `Personal — Pago directo`. Nunca CIUDAD. Archivo: `OHIGGINS/Gastos_OHIGGINS_2026.xlsx`
 
 ## ABL (AGIP) — partidas por propiedad
-El settlement de Mercado Pago **no trae la partida**; mapear a mano.
-- **CIUDAD 1132** → partida **397789** → montos **≤ $80.000** → fila ABL CIUDAD
-- **OHIGGINS** → partida **3016365** → montos **> $80.000** → `OHIGGINS/Gastos_OHIGGINS_2026.xlsx` (nunca CIUDAD)
-- AVA / BONORINO → partidas pendientes
+**Lo único que define la propiedad es el número de partida** (Sol, 2026-12-19). No usar el monto: la regla vieja "≤ $80.000 = CIUDAD" está DEROGADA (asignó a CIUDAD pagos que eran de Bonorino).
+El settlement de Mercado Pago no trae la partida; verla en MP > AGIP ABL GCBA > Histórico (muestra "Número de partida") o preguntar a Sol. Si no se conoce la partida, no cargar.
+- **OHIGGINS** → partida **3016365** → `OHIGGINS/Gastos_OHIGGINS_2026.xlsx` (nunca CIUDAD)
+- **BONORINO** → partida **1084069** (nunca CIUDAD)
+- **CIUDAD 1132** → pendiente confirmar (BBVA la agenda como `CIUDADABL 0070039773890`; antes figuraba `397789`)
+- AVA → partida pendiente
 - Referencia: `CIUDAD/_inbox/abl_partidas.csv`
 
 ## ALMACEN SOL — taxonomía fija (detalle)
@@ -151,7 +153,7 @@ Nunca van a Almacen Detalle ni a la matriz `2026` de CIUDAD (excepto PedidosYa P
   - **Maria Soledad Sanes** → **CIUDAD** (cuenta `00008917502309`)
   - **Marta Chagas** / Sanes M.i.chagas → **OHIGGINS** (cuenta `9267222037` · O'Higgins 2225 8)
   - **INVALMAR / Ivilmar** → **OHIGGINS**
-- **ABL AGIP**: CIUDAD partida `397789` (≤$80.000) · OHIGGINS partida `3016365` (>$80.000)
+- **ABL AGIP**: solo por partida, nunca por monto · OHIGGINS `3016365` · BONORINO `1084069` · CIUDAD pendiente confirmar (BBVA la agenda como `CIUDADABL 0070039773890`; antes figuraba `397789`)
 - Referencia: `CIUDAD/_inbox/utilidades_cuentas.csv`
 
 

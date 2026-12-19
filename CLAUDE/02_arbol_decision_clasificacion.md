@@ -43,8 +43,10 @@ Si es **transferencia recibida / ingreso** → `Transferencias recibidas`.
 | Edenor Marta Chagas / INVALMAR | **OHIGGINS** · LUZ |
 | Metrogas cliente `30010996459` | CIUDAD · GAS |
 | Metrogas cliente `10139236800` (INVALMAR) | **OHIGGINS** · GAS |
-| ABL ≤ $80.000 / partida `397789` | CIUDAD · ABL |
-| ABL > $80.000 / partida `3016365` | **OHIGGINS** · ABL |
+| ABL partida `3016365` | **OHIGGINS** · ABL |
+| ABL partida `1084069` | **BONORINO** · ABL |
+| ABL partida CIUDAD (pendiente confirmar; BBVA `0070039773890`) | CIUDAD · ABL |
+| ABL sin partida conocida | no cargar; preguntar a Sol (nunca decidir por monto) |
 | Susana Carmen Ortiz | CIUDAD · LIMPIEZA CASA (Tabla Susi col. Y); compras → Almacen Detalle |
 | PedidosYa Plus | CIUDAD · SUSCRIPCIONES |
 | Spotify | CIUDAD · STREAMING |
