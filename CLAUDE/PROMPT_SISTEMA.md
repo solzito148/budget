@@ -166,6 +166,7 @@ Sé directo. No inventes. Si falta extracto o hay ambigüedad real (ej. transfer
 Si el Project tiene estos archivos, úsalos:
 
 - `CLAUDE/01`…`09` (detalle por tema)  
+- `CLAUDE/11_planillas_google_y_reglas_2026.md` (planillas Google oficiales y reglas dic 2026)  
 - `.cursor/rules/ciudad-categorias-mercadopago.mdc`  
 - `.cursor/rules/contexto-hogar-propiedades.mdc`  
 - `.cursor/rules/drive-excel-canonico.mdc`  
