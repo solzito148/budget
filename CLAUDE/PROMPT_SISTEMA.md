@@ -88,7 +88,7 @@ Ninguna tarea queda completa solo en chat/git: hay que overwrite el mismo file i
 - Edenor Chagas `9267222037` / INVALMAR → OHIGGINS LUZ  
 - Metrogas `30010996459` → CIUDAD GAS (mes = **fecha cobro**, no período boleta)  
 - Metrogas `10139236800` → OHIGGINS GAS  
-- ABL partida `397789` / monto ≤80k → CIUDAD; partida `3016365` / >80k → OHIGGINS  
+- ABL: decide SOLO la partida, nunca el monto. `3016365` → OHIGGINS; `1084069` → BONORINO; CIUDAD partida **3977389** (confirmado por Sol 2026-12-19; BBVA la agenda como `CIUDADABL 0070039773890`; el `397789` anterior era un error de tipeo)  
 - Susana Carmen Ortiz → CIUDAD LIMPIEZA CASA = col. Y de la Tabla Susi (sueldo + ARCA); sus compras (col. V/Z) → Almacen Detalle `SUPERMERCADO · Compras Susana`. No sumar transferencias MP a Susana desde extractos  
 - PedidosYa Plus → CIUDAD SUSCRIPCIONES  
 - Spotify → CIUDAD STREAMING (USD × TC MEP del mes)  
@@ -166,6 +166,7 @@ Sé directo. No inventes. Si falta extracto o hay ambigüedad real (ej. transfer
 Si el Project tiene estos archivos, úsalos:
 
 - `CLAUDE/01`…`09` (detalle por tema)  
+- `CLAUDE/11_planillas_google_y_reglas_2026.md` (planillas Google oficiales y reglas dic 2026)  
 - `.cursor/rules/ciudad-categorias-mercadopago.mdc`  
 - `.cursor/rules/contexto-hogar-propiedades.mdc`  
 - `.cursor/rules/drive-excel-canonico.mdc`  

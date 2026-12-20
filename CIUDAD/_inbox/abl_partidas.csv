@@ -1,5 +1,5 @@
-propiedad,partida_abl,archivo,regla_monto,notas
-CIUDAD,397789,CIUDAD/Gastos_CIUDAD_1132_2026.xlsx,<=80000,ABL AGIP
-OHIGGINS,3016365,OHIGGINS/Gastos_OHIGGINS_2026.xlsx,>80000,ABL AGIP
+propiedad,partida_abl,archivo,regla,notas
+OHIGGINS,3016365,OHIGGINS/Gastos_OHIGGINS_2026.xlsx,solo partida,ABL AGIP · confirmado por Sol 2026-12-19
+BONORINO,1084069,BONORINO,solo partida,ABL AGIP · confirmado por Sol 2026-12-19
+CIUDAD,3977389,CIUDAD/Gastos_CIUDAD_1132_2026.xlsx,solo partida,ABL AGIP · confirmado por Sol 2026-12-19 · BBVA la agenda como CIUDADABL 0070039773890
 AVA,,,pendiente,
-BONORINO,,,pendiente,

@@ -35,6 +35,7 @@ Documentación operativa del sistema de gastos (CIUDAD / SOL / OHIGGINS / BONORI
 | [`07_ava_bbva_cashflow.md`](07_ava_bbva_cashflow.md) | AVA 50/50, MEP, BBVA, compromisos |
 | [`08_drive_formato_fuentes.md`](08_drive_formato_fuentes.md) | Jerarquía de fuentes, formato, Drive |
 | [`09_mapa_comercios.md`](09_mapa_comercios.md) | Lookup rápido comercio → destino |
+| [`11_planillas_google_y_reglas_2026.md`](11_planillas_google_y_reglas_2026.md) | Google Sheets oficiales (IDs) y reglas confirmadas por Sol (mes de pago, ABL por partida, almacén, triage MP) |
 
 ## Fuente de verdad en el repo
 

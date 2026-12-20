@@ -39,13 +39,15 @@ Asignar al mes de la **fecha de cobro** (pago efectivo BBVA / vencimiento), **no
 
 ## ABL (AGIP)
 
-El settlement MP **no trae partida** → mapear a mano:
+Lo único que define la propiedad es la **partida**, nunca el monto (Sol, 2026-12-19; la regla "≤ $80.000 = CIUDAD" quedó derogada).
+El settlement MP no trae partida → verla en el Histórico de AGIP en la app de MP.
 
-| Propiedad | Partida | Regla monto | Archivo |
-|-----------|---------|-------------|---------|
-| CIUDAD | `397789` | ≤ $80.000 | CIUDAD |
-| OHIGGINS | `3016365` | > $80.000 | OHIGGINS |
-| AVA / BONORINO | pendiente | — | — |
+| Propiedad | Partida | Archivo |
+|-----------|---------|---------|
+| OHIGGINS | `3016365` | OHIGGINS |
+| BONORINO | `1084069` | BONORINO |
+| CIUDAD | `3977389` (BBVA `0070039773890`) | CIUDAD |
+| AVA | pendiente | — |
 
 ## Limpieza CIUDAD
 
